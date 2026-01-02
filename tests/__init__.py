@@ -1,0 +1,1 @@
+"""dbt-autodoc test suite."""
